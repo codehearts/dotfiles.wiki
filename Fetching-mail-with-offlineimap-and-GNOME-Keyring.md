@@ -9,3 +9,8 @@ This can be done with the `keyring` library for Python. Simply pop open a consol
     $ python2
     >>> import keyring
     >>> keyring.set_password("offlineimap", "username@host.net", "MYPASSWORD")
+
+### Fetching mail periodically
+offlineimap's periodic mail retrieval seems to be unreliable and has been described as "flakey" by others who have experienced problems with it. I personally use a [shell script that I wrote](https://github.com/nejsan/arch-shell-scripts/blob/master/getmail) to invoke offlineimap if it is not already running, and run that from cron periodically.
+
+If you want to try that, you can download my script, mark it as executable with `$ chmod +x path/to/script`, and add the crontab entry with `crontab -e`. My crontab entry looks like `*/5 * * * * /path/to/script` to run it every 5 minutes.
