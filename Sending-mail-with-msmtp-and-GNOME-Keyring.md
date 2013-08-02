@@ -7,7 +7,7 @@ Python and GNOME Keyring are necessary for using GNOME Keyring with msmtp. I bel
 It's not important where `arch/msmtp/msmtp-gnome-tool.py` is located, you should hopefully only need it once. Regardless, I personally keep it in `~/.msmtp/msmtp-gnome-tool.py` for when I change my email credentials.
 
 ### Setting msmtp passwords in GNOME Keyring
-This is done with `msmtp-gnome-tool.py`. The tool is run from the command line using `./msmtp-gnome-tool.py`, or `python2 msmtp-gnome-tool.py` for me because of my Python configuration. Here's a quick example of how to use it:
+This is done with `msmtp-gnome-tool.py`. The tool is run from the command line using `$ ./msmtp-gnome-tool.py`, or `$ python2 msmtp-gnome-tool.py` for me because of my Python configuration. Here's a quick example of how to use it:
 
     $ python2 msmtp-gnome-tool.py -s -u <user> -e <host>
 
