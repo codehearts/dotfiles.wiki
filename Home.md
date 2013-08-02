@@ -1,1 +1,6 @@
-Welcome to the dotfiles wiki!
+Just some documentation on how I've configured my personal machines. This isn't entirely geared towards myself, since others may find this information useful.
+
+## Arch Linux Configuration
+* Email
+  * [Fetching mail with offlineimap and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Fetching-mail-with-offlineimap-and-GNOME-Keyring)
+  * [Sending mail with msmtp and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Sending-mail-with-msmtp-and-GNOME-Keyring)
