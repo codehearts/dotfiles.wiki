@@ -1,3 +1,5 @@
+msmtp is a good choice for sending email, especially as mutt lacks in this area last I checked.
+
 ### Dependencies
 Python and GNOME Keyring are necessary for using GNOME Keyring with msmtp. I believe the `keyring` library for Python may also be a dependency for the `msmtp-gnome-tool.py` utility.
 
