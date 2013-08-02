@@ -11,4 +11,4 @@ This is done with `msmtp-gnome-tool.py`. The tool is run from the command line u
 
     $ python2 msmtp-gnome-tool.py -s -u <user> -e <host>
 
-`<user>` is the value of `user` in your `.msmtprc` and `<host>` is the value of `host` in your `.msmtprc`. `-s` sets the password, `-g` can be used to retrieve the password again, and `-d` can be used to delete the stored password.
+`<user>` is the value of `user` in your `.msmtprc`, and `<host>` is the value of `host` in your `.msmtprc`. `-s` sets the password, `-g` can be used to retrieve the password again, and `-d` can be used to delete the stored password.
