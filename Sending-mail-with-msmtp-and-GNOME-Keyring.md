@@ -2,7 +2,7 @@
 Python and GNOME Keyring are necessary for using GNOME Keyring with msmtp. I believe the `keyring` library for Python may also be a dependency for the `msmtp-gnome-tool.py` utility.
 
 ### Setup
-`arch/msmtprc-sample` should be modified according to the comments at the top of the file and then moved to `~/.msmtprc`. The permissions on `~/.msmtprc` should be set using `$ chmod 600` ~/.msmtprc`; msmtp may refuse to read the file if permissions are not acceptable.
+`arch/msmtprc-sample` should be modified according to the comments at the top of the file and then moved to `~/.msmtprc`. The permissions on `~/.msmtprc` should be set using `$ chmod 600 ~/.msmtprc`; msmtp may refuse to read the file if permissions are not acceptable.
 
 It's not important where `arch/msmtp/msmtp-gnome-tool.py` is located, you should hopefully only need it once. Regardless, I personally keep it in `~/.msmtp/msmtp-gnome-tool.py` for when I change my email credentials.
 
