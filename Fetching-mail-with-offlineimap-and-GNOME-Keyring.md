@@ -1,3 +1,5 @@
+offlineimap is a good choice for syncing email between the server and your own machine, especially if you expect to be offline often or in an area with poor connectivity (like a university campus, *cough*). It plays fetch pretty well with mutt.
+
 ### Dependencies
 I rely on the `keyring` library for Python to use GNOME Keyring with offlineimap. Of course, this means you'll also need Python and GNOME Keyring. I'm more comfortable doing it this way than storing my passwords in plaintext within the config file.
 
