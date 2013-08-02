@@ -1,3 +1,6 @@
+### Dependencies
+I rely on the `keyring` library for Python to use GNOME Keyring with offlineimap. Of course, this means you'll also need Python.
+
 ### Setup
 `arch/offlineimaprc-sample` should be modified according to the comments at the top of the file and then moved to `~/.offlineimaprc`. The permissions on `~/.offlineimaprc` should be set using `$ chmod 600 ~/.offlineimaprc`; offlineimap may refuse to read the file if permissions are not acceptable.
 
