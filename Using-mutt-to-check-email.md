@@ -13,7 +13,7 @@ I find it more convenient to have my mailbox folders presented in a sidebar, so 
     $ yaourt -S mutt-sidebar # For the patched version with a sidebar
     $ sudo pacman -S mutt    # For plain vanilla mutt
 
-`arch/muttrc-sample` should be modified according to the comments at the top of the file and then moved to `~/.muttrc`. You should also create a `.mutt` directory in your home directory.
+`arch/muttrc-sample` should be modified according to the comments at the top of the file and then moved to `~/.muttrc`. You should also create a `.mutt/` directory in your home directory.
 
 My sample muttrc has three accounts: Gmail, a school address managed through Gmail, and a custom address from my own domain. You can remove the folder-hook and account-hook entries for any of these sample accounts that you don't need. Each of these accounts will have its own directory placed in `~/Mail/`.
 
