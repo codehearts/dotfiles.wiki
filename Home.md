@@ -6,5 +6,6 @@ Just some documentation on how I've configured my personal machines. This isn't 
   * [Fetching mail with offlineimap and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Fetching-mail-with-offlineimap-and-GNOME-Keyring)
   * [Sending mail with msmtp and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Sending-mail-with-msmtp-and-GNOME-Keyring)
 * Applications
+  * [Opening urls with urlview](https://github.com/nejsan/dotfiles/wiki/Opening-urls-with-urlview)
   * [Viewing images with feh](https://github.com/nejsan/dotfiles/wiki/Viewing-images-with-feh)
   * [Reading PDFs with Zathura](https://github.com/nejsan/dotfiles/wiki/Reading-PDFs-with-Zathura)
