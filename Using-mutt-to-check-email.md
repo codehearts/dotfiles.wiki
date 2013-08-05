@@ -6,6 +6,9 @@ These dependencies are optional for using mutt, but my sample config assumes tha
 * msmtp
 * vim
 * urlview
+* lynx
+* feh (light-weight image viewer)
+* zathura (PDF reader)
 
 ### Setup
 I find it more convenient to have my mailbox folders presented in a sidebar, so I've installed `mutt-sidebar` from the AUR instead of the official mutt package. This is a patched version of mutt with a sidebar.
@@ -17,7 +20,7 @@ I find it more convenient to have my mailbox folders presented in a sidebar, so 
 
 My sample muttrc has three accounts: Gmail, a school address managed through Gmail, and a custom address from my own domain. You can remove the folder-hook and account-hook entries for any of these sample accounts that you don't need. Each of these accounts will have its own directory placed in `~/Mail/`.
 
-`~/.mutt/` will be used to store information such as email aliases and temporary mutt files. `arch/mutt/solarized-dark` can be moved to `~/.mutt/` if you want to try using that theme with mutt. The rest of my muttrc sets some keys to be more vim-like and changes some display and filter settings. The settings should be fairly well documented and are based on [Steve Losh's Homely Mutt article](http://stevelosh.com/blog/2012/10/the-homely-mutt/).
+`~/.mutt/` will be used to store information such as email aliases and temporary mutt files. `arch/mutt/mailcap` should be moved to `~/.mutt/` to define how certain attachments should be opened. `arch/mutt/solarized-dark` can be moved to `~/.mutt/` if you want to try using that theme with mutt. The rest of my muttrc sets some keys to be more vim-like and changes some display and filter settings. The settings should be fairly well documented and are based on [Steve Losh's Homely Mutt article](http://stevelosh.com/blog/2012/10/the-homely-mutt/).
 
 #### Account setup
 Each account has its own config file which should be placed in `~/.mutt/`. This file will also set the location of the mail folder for the account, as well as the account's address, how to send mail from that address, and how certain folders should be treated for that account.
@@ -44,3 +47,10 @@ If you installed `mutt-sidebar`, the vertical arrow keys will navigate the sideb
 * `p`: postpone message
 
 The rest of the key bindings are left as their defaults. You can bring up a list of which keys are assigned to what functions from within mutt.
+
+#### Mailcap settings
+The mailcap file defines how to open attachments. My settings are as follows, but you should change them to use the software *you* like:
+* Images are opened with: feh
+* PDFs are opened with: zathura
+* HTML is opened with: lynx
+* Plain text is opened with: vim
