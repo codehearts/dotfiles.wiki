@@ -1,4 +1,4 @@
-tmux is a terminal multiplexer which allows you to create split panes and "tabs" for your terminal session. It's also incredibly useful over ssh, although most servers seem to use Screen, which is also fine. Paired with (Powerline)[https://github.com/Lokaltog/powerline], tmux is a great way to be productive and still keep up with the weather or email.
+tmux is a terminal multiplexer which allows you to create split panes and "tabs" for your terminal session. It's also incredibly useful over ssh, although most servers seem to use Screen, which is also fine. Paired with [Powerline](https://github.com/Lokaltog/powerline), tmux is a great way to be productive and still keep up with the weather or email.
 
 ### Setup
 tmux is available in the official repositories.
@@ -8,7 +8,7 @@ tmux is available in the official repositories.
 My own tmux configuration is at `arch/tmux.conf`. This should be moved to `~/.tmux.conf` and modified to suit your needs.
 
 ### My configuration
-I've changed the command prefix from `ctrl-b` to `ctrl-a` to be easier to reach with one hand. The terminal is set to `screen-256color` to play nice with irssi (and believe me, they play *nice*). Window indexing is set to start at 1 instead of 0 because it makes more sense when you don't have a numpad. My config then sources (Powerline)[https://github.com/Lokaltog/powerline], which is a great utility that looks nice and can present the weather, unread email count, Git branch, etc, right from tmux's status bar. You can remove the last line if you don't intend to use Powerline.
+I've changed the command prefix from `ctrl-b` to `ctrl-a` to be easier to reach with one hand. The terminal is set to `screen-256color` to play nice with irssi (and believe me, they play *nice*). Window indexing is set to start at 1 instead of 0 because it makes more sense when you don't have a numpad. My config then sources [Powerline](https://github.com/Lokaltog/powerline), which is a great utility that looks nice and can present the weather, unread email count, Git branch, etc, right from tmux's status bar. You can remove the last line if you don't intend to use Powerline.
 
 ### Using tmux
 A lot of people set their terminal to execute `tmux` on startup, but I personally only use it in shell scripts for running certain terminal applications or when I feel like it.
