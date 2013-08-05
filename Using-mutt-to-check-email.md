@@ -42,3 +42,5 @@ If you installed `mutt-sidebar`, the vertical arrow keys will navigate the sideb
 
 #### Compose view key bindings
 * `p`: postpone message
+
+The rest of the key bindings are left as their defaults. You can bring up a list of which keys are assigned to what functions from within mutt.
