@@ -10,9 +10,11 @@ I personally went with the mupdf dependency because it was either a smaller pack
     $ yaourt -S zathura-pdf-poppler # To use poppler for rendering PDFs
 
 ### Using Zathura
-Zathura might be a little intimidating at first. Pressing `o` will start you off with opening a file. By default the height of the page will match the height of the window, but you can make the page as wide as the window by pressing `s`, and return it to be as tall as the window with `a`. `ctrl-d`/`ctrl-u` will scroll by half the window's height, `ctrl-f`/`ctrl-b` will scroll by the window's height. `J`/`K` can be used to navigate by page, `j`/`k` by a single line. If you're familiar with vim you'll recognized that `gg` and `G` go to the top and bottom respectively, and you can go to any page with `#G` where # is the number of the page. `ctrl-n` will show/hide the statusbar at the bottom, and `ctrl-m` will toggle the input bar. `q` will quit Zathura.
+Zathura might be a little intimidating at first. Pressing `o` will start you off with opening a file. By default the height of the page will match the height of the window, but you can make the page as wide as the window by pressing `s`, and return it to be as tall as the window with `a`.
 
-Check out Zathura's man page for a better idea of what it can do.
+`ctrl-d`/`ctrl-u` will scroll by half the window's height, `ctrl-f`/`ctrl-b` will scroll by the window's height. `J`/`K` can be used to navigate by page, `j`/`k` by a single line. If you're familiar with vim you'll recognized that `gg` and `G` go to the top and bottom respectively, and you can go to any page with `#G` where # is the number of the page.
+
+`ctrl-n` will show/hide the statusbar at the bottom, and `ctrl-m` will toggle the input bar. `q` will quit Zathura. Check out Zathura's man page for a better idea of what it can do!
 
 #### Bookmarking
 You can bookmark the current page with `:bmark <bookmark_name>`, and bring up a list of bookmarks with `:blist <tab>`.
