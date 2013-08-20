@@ -10,6 +10,7 @@ Just some documentation on how I've configured my personal machines. This isn't 
   * [Sending mail with msmtp and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Sending-mail-with-msmtp-and-GNOME-Keyring)
 * Music
   * [Organizing music with MPD](https://github.com/nejsan/dotfiles/wiki/Organizing-music-with-MPD)
+  * [Playing music with ncmpcpp](https://github.com/nejsan/dotfiles/wiki/Playing-music-with-ncmpcpp)
 * Applications
   * Firefox (`$ sudo pacman -S firefox`)
      * [Vimperator](https://github.com/nejsan/dotfiles/wiki/Using-Firefox-like-Vim-with-Vimperator) (Plugin for making Firefox work more like Vim. Great for avoiding the mouse.)
