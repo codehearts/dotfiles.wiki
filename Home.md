@@ -3,7 +3,7 @@ Just some documentation on how I've configured my personal machines. This isn't 
 ## Arch Linux Configuration
 * Setup
   * Display Manager
-    * [SLiM](https://github.com/nejsan/dotfiles/wiki/Logging-in-with-SLiM)
+     * [SLiM](https://github.com/nejsan/dotfiles/wiki/Logging-in-with-SLiM)
 * Email
   * [Using mutt to check email](https://github.com/nejsan/dotfiles/wiki/Using-mutt-to-check-email)
   * [Fetching mail with offlineimap and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Fetching-mail-with-offlineimap-and-GNOME-Keyring)
