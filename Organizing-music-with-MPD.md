@@ -10,4 +10,4 @@ After installing MPD, I created some files and directories for it to use.
     $ mkdir -p ~/.mpd/{playlists,tmp}
     $ touch ~/.mpd/{database,log,pid,state}
 
-Then I edited `~.mpdconf` to use them. You can use my personal configuration file at `arch/mpdconf`. It uses `~/Music/` as the directory where my music is stored and the files/directories that I created for their own purposes. Nothing else is changed aside from that, so it's practically a clean slate.
+Then I edited `~/.mpdconf` to use them. You can use my personal configuration file at `arch/mpdconf`. It uses `~/Music/` as the directory where my music is stored and the files/directories that I created for their own purposes. Nothing else is changed aside from that, so it's practically a clean slate.
