@@ -11,5 +11,6 @@ Just some documentation on how I've configured my personal machines. This isn't 
   * [Opening urls with urlview](https://github.com/nejsan/dotfiles/wiki/Opening-urls-with-urlview)
   * [Viewing images with feh](https://github.com/nejsan/dotfiles/wiki/Viewing-images-with-feh)
   * [Reading PDFs with Zathura](https://github.com/nejsan/dotfiles/wiki/Reading-PDFs-with-Zathura)
+  * [Looking up things with dict](https://github.com/nejsan/dotfiles/wiki/Looking-up-things-with-dict)
 * Miscellaneous Packages
   * archey (Outputs system information nicely. `$ yaourt -S archey3`)
