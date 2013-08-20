@@ -12,6 +12,4 @@ Just some documentation on how I've configured my personal machines. This isn't 
   * [Viewing images with feh](https://github.com/nejsan/dotfiles/wiki/Viewing-images-with-feh)
   * [Reading PDFs with Zathura](https://github.com/nejsan/dotfiles/wiki/Reading-PDFs-with-Zathura)
 * Miscellaneous Packages
-  * pip (Package manager for Python. `$ sudo pacman -S python2-pip`)
-  * pyglet (Windowing and multimedia library for Python. `$ sudo pacman -S pyglet`)
   * archey (Outputs system information nicely. `$ yaourt -S archey3`)
