@@ -8,6 +8,8 @@ Just some documentation on how I've configured my personal machines. This isn't 
   * [Using mutt to check email](https://github.com/nejsan/dotfiles/wiki/Using-mutt-to-check-email)
   * [Fetching mail with offlineimap and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Fetching-mail-with-offlineimap-and-GNOME-Keyring)
   * [Sending mail with msmtp and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Sending-mail-with-msmtp-and-GNOME-Keyring)
+* Music
+  * [Organizing music with MPD](https://github.com/nejsan/dotfiles/wiki/Organizing-music-with-MPD)
 * Applications
   * Firefox (`$ sudo pacman -S firefox`)
      * [Vimperator](https://github.com/nejsan/dotfiles/wiki/Using-Firefox-like-Vim-with-Vimperator) (Plugin for making Firefox work more like Vim. Great for avoiding the mouse.)
