@@ -13,4 +13,5 @@ Just some documentation on how I've configured my personal machines. This isn't 
   * [Reading PDFs with Zathura](https://github.com/nejsan/dotfiles/wiki/Reading-PDFs-with-Zathura)
   * [Looking up things with dict](https://github.com/nejsan/dotfiles/wiki/Looking-up-things-with-dict)
 * Miscellaneous Packages
+  * unzip (Unzips zip archives. `$ sudo pacman -S unzip`)
   * archey (Outputs system information nicely. `$ yaourt -S archey3`)
