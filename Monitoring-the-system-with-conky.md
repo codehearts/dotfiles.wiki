@@ -31,4 +31,5 @@ And, of course, you'll probably want to change the weather data source.
 My old conkyrc is something I hacked together immediately after installing conky. I used it as a strip across the right side of my desktop, and didn't get around to prettying it up much. It uses Helvetica Neue as the typeface.
 
 It's not worth using as your own, but it might be of interest for anyone writing their own conkyrc. I'm also posting this here because a friend was curious.
+
 ![My old conkyrc](https://raw.github.com/nejsan/dotfiles/master/arch/screenshots/conky-old.png)
