@@ -15,6 +15,7 @@ Just some documentation on how I've configured my personal machines. This isn't 
      * I personally only use Chrome for viewing Flash content. For whatever reason, the font rendering is incredibly poor on my machine.
   * [Dropbox](https://github.com/nejsan/dotfiles/wiki/Dropbox-on-Arch) (Includes information on starting/stopping via netctl.)
   * [Working with tmux](https://github.com/nejsan/dotfiles/wiki/Working-with-tmux)
+  * [Monitoring the system with conky](https://github.com/nejsan/dotfiles/wiki/Monitoring-the-system-with-conky)
   * [Opening urls with urlview](https://github.com/nejsan/dotfiles/wiki/Opening-urls-with-urlview)
   * [Viewing images with feh](https://github.com/nejsan/dotfiles/wiki/Viewing-images-with-feh)
   * [Reading PDFs with Zathura](https://github.com/nejsan/dotfiles/wiki/Reading-PDFs-with-Zathura)
