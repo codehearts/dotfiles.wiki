@@ -9,7 +9,7 @@ Just some documentation on how I've configured my personal machines. This isn't 
   * [Fetching mail with offlineimap and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Fetching-mail-with-offlineimap-and-GNOME-Keyring)
   * [Sending mail with msmtp and GNOME Keyring](https://github.com/nejsan/dotfiles/wiki/Sending-mail-with-msmtp-and-GNOME-Keyring)
 * Music
-  * [Organizing music with MPD](https://github.com/nejsan/dotfiles/wiki/Organizing-music-with-MPD)
+  * [Organizing music with mpd](https://github.com/nejsan/dotfiles/wiki/Organizing-music-with-mpd)
   * [Playing music with ncmpcpp](https://github.com/nejsan/dotfiles/wiki/Playing-music-with-ncmpcpp)
 * Applications
   * Firefox (`$ sudo pacman -S firefox`)
