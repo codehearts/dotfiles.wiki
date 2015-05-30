@@ -10,3 +10,12 @@ The first thing I did was install Arch according to the [Arch Wiki's installatio
     /dev/sda4    128G   Linux filesystem
     /dev/sda5    109.4G Microsoft basic data
     /dev/sda6    449M   Windows recovery environment
+
+# Dell XPS 13 (2015)
+
+## Audio
+To enable audio, I had to create `/etc/modprobe.d/alsa-base.conf` with the following contents:
+
+    options snd-hda-intel index=1,0
+
+This changes the sound device from HDMI to PCH. The Master channel then needs to be unmuted from `xfce4-mixer` or with `alsamixer` from the `alsa-utils` package. A reboot is then necessary.
