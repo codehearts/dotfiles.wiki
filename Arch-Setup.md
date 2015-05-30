@@ -11,6 +11,13 @@ The first thing I did was install Arch according to the [Arch Wiki's installatio
     /dev/sda5    109.4G Microsoft basic data
     /dev/sda6    449M   Windows recovery environment
 
+During the installation, I made sure that `/dev/sda1` was mounted at `/boot`.
+
+For the bootloader, I decided to use rEFInd because it looks nicer than GRUB and I found it easier to configure. To install it, just run `pacman refind-efi` and then install it with `refind-install` (assuming you have your EFI partition mounted).
+
+## Configuring rEFInd
+I really like the [rEFInd Minimal](https://github.com/EvanPurkhiser/rEFInd-minimal) theme by [@EvanPurkhiser](https://github.com/EvanPurkhiser), which can be installed easily with Git on the system. Simply `cd /boot/EFI/refind/` (or your equivalent directory) and run `git clone https://github.com/EvanPurkhiser/rEFInd-minimal.git`. Then just follow the instructions in his repo to get set up.
+
 # Dell XPS 13 (2015)
 
 ## Audio
