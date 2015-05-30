@@ -2,6 +2,7 @@ Documentation on how I've configured my personal machines. This isn't entirely g
 
 ## Arch Linux
 See [[Arch Setup]].
+* [[Dell XPS 13 (2015) Specific|Arch Setup#dell-xps-13-2015]]
 
 ## Misc. Software
 * [[mutt]]
