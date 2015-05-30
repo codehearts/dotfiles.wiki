@@ -15,6 +15,8 @@ During the installation, I made sure that `/dev/sda1` was mounted at `/boot`.
 
 For the bootloader, I decided to use rEFInd because it looks nicer than GRUB and I found it easier to configure. To install it, just run `pacman refind-efi` and then install it with `refind-install` (assuming you have your EFI partition mounted).
 
+I also installed `sudo` so that my non-root user can run priviledged commands. It's as easy as `pacman -S sudo` and then `visudo` to configure who has what permissions.
+
 ## Configuring rEFInd
 I really like the [rEFInd Minimal](https://github.com/EvanPurkhiser/rEFInd-minimal) theme by [@EvanPurkhiser](https://github.com/EvanPurkhiser), which can be installed easily with Git on the system. Simply `cd /boot/EFI/refind/` (or your equivalent directory) and run `git clone https://github.com/EvanPurkhiser/rEFInd-minimal.git`. Then just follow the instructions in his repo to get set up.
 
