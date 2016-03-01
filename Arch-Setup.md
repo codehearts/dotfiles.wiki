@@ -28,6 +28,6 @@ The first thing I did was create my own user by running `useradd -m <user> && pa
 ## Audio
 To enable audio, I had to create `/etc/modprobe.d/alsa-base.conf` with the following contents:
 
-    options snd-hda-intel index=1,0
+    options snd_hda_intel index=1,0
 
-This changes the sound device from HDMI to PCH. The Master channel then needs to be unmuted from `xfce4-mixer` or with `alsamixer` from the `alsa-utils` package. A reboot is then necessary.
+This changes the sound device from HDMI to PCH. The Master channel then needs to be unmuted with `alsamixer` from the `alsa-utils` package. A reboot is then necessary.
