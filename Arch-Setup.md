@@ -21,7 +21,7 @@ I also installed `sudo` so that my non-root user can run priviledged commands. I
 I really like the [rEFInd Minimal](https://github.com/EvanPurkhiser/rEFInd-minimal) theme by [@EvanPurkhiser](https://github.com/EvanPurkhiser), which can be installed easily with Git on the system. Simply `cd /boot/EFI/refind/` (or your equivalent directory) and run `git clone https://github.com/EvanPurkhiser/rEFInd-minimal.git`. Then just follow the instructions in his repo to get set up.
 
 # Arch Linux Setup
-The first thing I did was create my own user by running `useradd -m <user> && passwd <user>`. I then set up the system for my user account by installing Git (`pacman -S git`) and running `git clone https://github.com/nejsan/dotfiles.git`. Just `cd dotfiles` and `./setup.sh --arch` and everything can be set up more-or-less to my liking.
+The first thing I did was create my own user by running `useradd -m <user> && passwd <user>`. I then set up the system for my user account by installing Git (`pacman -S git`) and running `git clone https://github.com/codehearts/dotfiles.git`. Just `cd dotfiles` and `./katify.sh --arch` and everything can be set up more-or-less to my liking.
 
 # Dell XPS 13 (2015)
 
